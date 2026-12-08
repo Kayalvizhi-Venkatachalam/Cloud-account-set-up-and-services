@@ -151,7 +151,7 @@ Monitoring and logging service.
 Notification service.
 
 ## OUTPUT:
-<img width="1861" height="765" alt="Screenshot 2026-10-15 142520" src="https://github.com/user-attachments/assets/fb27086d-263d-4d11-8f23-e435b763135d" />
+<img width="1862" height="912" alt="Screenshot 2026-12-08 090323" src="https://github.com/user-attachments/assets/8090d0a0-dcc9-4380-a8e3-a4ccd0eddad9" />
 
 
 ## RESULT:
